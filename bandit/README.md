@@ -17,10 +17,15 @@ Refresh Linux fundamentals through hands-on problem-solving.
 | Bandit 4 | Completed | File types | [Levels 0–7](levels-00-07.md) |
 | Bandit 5 | Completed | Finding files by properties | [Levels 0–7](levels-00-07.md) |
 | Bandit 6 | Completed | Finding files by owner/group/size | [Levels 0–7](levels-00-07.md) |
-| Bandit 7 | In progress | Searching text with `grep` | [Levels 0–7](levels-00-07.md) |
-| Bandit 8 | Not started | Sorting and unique lines |  |
-| Bandit 9 | Not started | Strings in binary files |  |
-| Bandit 10 | Not started | Base64 decoding |  |
+| Bandit 7 | Completed | Searching text with `grep` | [Levels 0–7](levels-00-07.md) |
+| Bandit 8 | Completed | Sorting and unique lines | [Levels 8–15](levels-08-15.md) |
+| Bandit 9 | Completed | Strings in binary files | [Levels 8–15](levels-08-15.md) |
+| Bandit 10 | Completed | Base64 decoding | [Levels 8–15](levels-08-15.md) |
+| Bandit 11 | Completed | ROT13 with `tr` | [Levels 8–15](levels-08-15.md) |
+| Bandit 12 | Completed | Hex dump and compression layers | [Levels 8–15](levels-08-15.md) |
+| Bandit 13 | Completed | SSH private key login | [Levels 8–15](levels-08-15.md) |
+| Bandit 14 | Completed | Connecting with `nc` | [Levels 8–15](levels-08-15.md) |
+| Bandit 15 | Completed | SSL/TLS with `openssl s_client` | [Levels 8–15](levels-08-15.md) |
 
 ## Write-up rule
 

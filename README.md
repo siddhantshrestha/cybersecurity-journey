@@ -45,7 +45,7 @@ For every study session, I record:
 
 | Area | Status |
 |---|---|
-| OverTheWire Bandit | Level 7 in progress |
+| OverTheWire Bandit | Levels 0–15 completed |
 | Linux fundamentals | In progress |
 | Networking | Not started in this journal |
 | Windows / Active Directory | Not started in this journal |
