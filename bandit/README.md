@@ -26,6 +26,8 @@ Refresh Linux fundamentals through hands-on problem-solving.
 | Bandit 13 | Completed | SSH private key login | [Levels 8–15](levels-08-15.md) |
 | Bandit 14 | Completed | Connecting with `nc` | [Levels 8–15](levels-08-15.md) |
 | Bandit 15 | Completed | SSL/TLS with `openssl s_client` | [Levels 8–15](levels-08-15.md) |
+| Bandit 16 | Completed | Port scanning with `nmap`, SSL/TLS service | [Levels 16–17](levels-16-17.md) |
+| Bandit 17 | Completed | Comparing files with `diff` | [Levels 16–17](levels-16-17.md) |
 
 ## Write-up rule
 
