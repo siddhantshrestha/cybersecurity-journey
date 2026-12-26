@@ -28,6 +28,9 @@ Refresh Linux fundamentals through hands-on problem-solving.
 | Bandit 15 | Completed | SSL/TLS with `openssl s_client` | [Levels 8–15](levels-08-15.md) |
 | Bandit 16 | Completed | Port scanning with `nmap`, SSL/TLS service | [Levels 16–17](levels-16-17.md) |
 | Bandit 17 | Completed | Comparing files with `diff` | [Levels 16–17](levels-16-17.md) |
+| Bandit 18 | Completed | SSH remote command, no shell | [Levels 18–20](levels-18-20.md) |
+| Bandit 19 | Completed | Setuid helper program | [Levels 18–20](levels-18-20.md) |
+| Bandit 20 | Completed | Netcat listener, setuid connector | [Levels 18–20](levels-18-20.md) |
 
 ## Write-up rule
 
